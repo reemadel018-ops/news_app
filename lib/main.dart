@@ -13,9 +13,9 @@ import 'core/theme/app_theme.dart';
 import 'ui/home/home_screen.dart';
 import 'ui/splash/splash_screen.dart';
 
-void main(){
-  // WidgetsFlutterBinding.ensureInitialized();
-  // await dotenv.load();
+void main()async{
+  WidgetsFlutterBinding.ensureInitialized();
+  await dotenv.load();
   runApp(MyApp());
 }
 
@@ -28,6 +28,7 @@ class MyApp extends StatelessWidget {
       create: (context) => AppConfigProvider(),
       child: Consumer<AppConfigProvider>(
         builder: (context, provider, _) => MaterialApp(
+          debugShowCheckedModeBanner: false,
           routes: {
             AppRoutes.splash: (_) => SplashScreen(),
             AppRoutes.home: (_) => HomeScreen(),

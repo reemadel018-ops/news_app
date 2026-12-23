@@ -1,4 +1,4 @@
-package com.example.new_c21_online
+package com.example.news_app
 
 import io.flutter.embedding.android.FlutterActivity
 
