@@ -2,6 +2,7 @@ import 'package:iconsax_plus/iconsax_plus.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:news_app/core/extensions/context_extension.dart';
 import 'package:news_app/core/extensions/widget_extension.dart';
+import 'package:news_app/core/l10n/app_localizations.dart';
 import 'package:news_app/core/provider/app_config_provider.dart';
 import 'package:news_app/models/news_category.dart';
 import 'package:news_app/ui/home/taps/home_tab.dart';
@@ -27,7 +28,7 @@ class _HomeScreenState extends State<HomeScreen> {
       appBar: AppBar(
         title: Text(
           index == -1
-              ? "Home"
+              ? AppLocalizations.of(context)!.home
               : provider.isEnglish
               ? categories[index].nameEn
               : categories[index].nameAr,
@@ -54,7 +55,7 @@ class _HomeScreenState extends State<HomeScreen> {
           height: 200,
           width: double.infinity,
           color: context.colors.primary,
-          child: Center(child: Text("News App", style: context.titleMedium!.copyWith(
+          child: Center(child: Text(AppLocalizations.of(context)!.appName, style: context.titleMedium!.copyWith(
             color: context.colors.surface
           ))),
         ),
@@ -70,7 +71,7 @@ class _HomeScreenState extends State<HomeScreen> {
               children: [
                 Icon(IconsaxPlusLinear.home),
                 16.horizontalSpacing,
-                Text("Go To Home", style: context.labelMedium),
+                Text(AppLocalizations.of(context)!.goToHome, style: context.labelMedium),
               ],
             ),
           ),
@@ -82,7 +83,7 @@ class _HomeScreenState extends State<HomeScreen> {
             children: [
               Icon(IconsaxPlusLinear.color_swatch),
               8.horizontalSpacing,
-              Text("Theme", style: context.labelMedium),
+              Text(AppLocalizations.of(context)!.theme, style: context.labelMedium),
             ],
           ),
         ),
@@ -100,11 +101,11 @@ class _HomeScreenState extends State<HomeScreen> {
             items: [
               DropdownMenuItem<ThemeMode>(
                 value: ThemeMode.dark,
-                child: Text("Dark"),
+                child: Text(AppLocalizations.of(context)!.dark),
               ),
               DropdownMenuItem<ThemeMode>(
                 value: ThemeMode.light,
-                child: Text("Light"),
+                child: Text(AppLocalizations.of(context)!.light),
               ),
             ],
             onChanged: (ThemeMode? value) {
@@ -120,7 +121,7 @@ class _HomeScreenState extends State<HomeScreen> {
             children: [
               Icon(IconsaxPlusLinear.language_circle),
               8.horizontalSpacing,
-              Text("Language", style: context.labelMedium),
+              Text(AppLocalizations.of(context)!.language, style: context.labelMedium),
             ],
           ),
         ),
@@ -138,11 +139,11 @@ class _HomeScreenState extends State<HomeScreen> {
             items: [
               DropdownMenuItem<String>(
                 value: "en",
-                child: Text("English"),
+                child: Text(AppLocalizations.of(context)!.english),
               ),
               DropdownMenuItem<String>(
                 value: "ar",
-                child: Text("Arabic"),
+                child: Text(AppLocalizations.of(context)!.arabic),
               ),
             ],
             onChanged: (String? value) {

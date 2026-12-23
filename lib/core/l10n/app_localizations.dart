@@ -98,83 +98,119 @@ abstract class AppLocalizations {
     Locale('en'),
   ];
 
-  /// No description provided for @enterYourName.
+  /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'Please enter your name'**
-  String get enterYourName;
+  /// **'News App'**
+  String get appName;
 
-  /// No description provided for @enterValidName.
+  /// No description provided for @home.
   ///
   /// In en, this message translates to:
-  /// **'Name must be at least 3 characters'**
-  String get enterValidName;
+  /// **'Home'**
+  String get home;
 
-  /// No description provided for @enterYourEmail.
+  /// No description provided for @goodMorning.
   ///
   /// In en, this message translates to:
-  /// **'Please enter your email'**
-  String get enterYourEmail;
+  /// **'Good Morning'**
+  String get goodMorning;
 
-  /// No description provided for @enterValidEmail.
+  /// No description provided for @newsForYou.
   ///
   /// In en, this message translates to:
-  /// **'Please enter a valid email address'**
-  String get enterValidEmail;
+  /// **'Here is Some News For You'**
+  String get newsForYou;
 
-  /// No description provided for @enterYourPassword.
+  /// No description provided for @general.
   ///
   /// In en, this message translates to:
-  /// **'Please enter your password'**
-  String get enterYourPassword;
+  /// **'General'**
+  String get general;
 
-  /// No description provided for @passwordTooShort.
+  /// No description provided for @business.
   ///
   /// In en, this message translates to:
-  /// **'Password must be at least 8 characters'**
-  String get passwordTooShort;
+  /// **'Business'**
+  String get business;
 
-  /// No description provided for @passwordWeak.
+  /// No description provided for @sports.
   ///
   /// In en, this message translates to:
-  /// **'Password must include uppercase, lowercase, a number, and a special character'**
-  String get passwordWeak;
+  /// **'Sports'**
+  String get sports;
 
-  /// No description provided for @confirmYourPassword.
+  /// No description provided for @technology.
   ///
   /// In en, this message translates to:
-  /// **'Please confirm your password'**
-  String get confirmYourPassword;
+  /// **'Technology'**
+  String get technology;
 
-  /// No description provided for @passwordsDoNotMatch.
+  /// No description provided for @entertainment.
   ///
   /// In en, this message translates to:
-  /// **'Passwords do not match'**
-  String get passwordsDoNotMatch;
+  /// **'Entertainment'**
+  String get entertainment;
 
-  /// No description provided for @enterEventTitle.
+  /// No description provided for @health.
   ///
   /// In en, this message translates to:
-  /// **'Please enter an event title'**
-  String get enterEventTitle;
+  /// **'Health'**
+  String get health;
 
-  /// No description provided for @eventTitleTooShort.
+  /// No description provided for @science.
   ///
   /// In en, this message translates to:
-  /// **'Event title must be at least 3 characters'**
-  String get eventTitleTooShort;
+  /// **'Science'**
+  String get science;
 
-  /// No description provided for @enterEventDescription.
+  /// No description provided for @viewAll.
   ///
   /// In en, this message translates to:
-  /// **'Please enter an event description'**
-  String get enterEventDescription;
+  /// **'View All'**
+  String get viewAll;
 
-  /// No description provided for @eventDescriptionTooShort.
+  /// No description provided for @goToHome.
   ///
   /// In en, this message translates to:
-  /// **'Event description must be at least 10 characters'**
-  String get eventDescriptionTooShort;
+  /// **'Go To Home'**
+  String get goToHome;
+
+  /// No description provided for @theme.
+  ///
+  /// In en, this message translates to:
+  /// **'Theme'**
+  String get theme;
+
+  /// No description provided for @dark.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get dark;
+
+  /// No description provided for @light.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get light;
+
+  /// No description provided for @language.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get language;
+
+  /// No description provided for @english.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get english;
+
+  /// No description provided for @arabic.
+  ///
+  /// In en, this message translates to:
+  /// **'العربية'**
+  String get arabic;
 }
 
 class _AppLocalizationsDelegate

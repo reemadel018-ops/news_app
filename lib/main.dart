@@ -39,7 +39,10 @@ class MyApp extends StatelessWidget {
           darkTheme: AppTheme(DarkColors()).theme,
           supportedLocales: AppLocalizations.supportedLocales,
           locale: Locale(provider.locale),
-          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          localizationsDelegates: const [
+            AppLocalizations.delegate,
+            ...GlobalMaterialLocalizations.delegates,
+          ],
         ),
       ),
     );

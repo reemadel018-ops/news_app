@@ -10,43 +10,59 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get enterYourName => 'يرجى إدخال اسمك';
+  String get appName => 'تطبيق الأخبار';
 
   @override
-  String get enterValidName => 'يجب أن يكون الاسم 3 أحرف على الأقل';
+  String get home => 'الرئيسية';
 
   @override
-  String get enterYourEmail => 'يرجى إدخال بريدك الإلكتروني';
+  String get goodMorning => 'صباح الخير';
 
   @override
-  String get enterValidEmail => 'يرجى إدخال بريد إلكتروني صحيح';
+  String get newsForYou => 'إليك بعض الأخبار';
 
   @override
-  String get enterYourPassword => 'يرجى إدخال كلمة المرور';
+  String get general => 'عام';
 
   @override
-  String get passwordTooShort => 'يجب أن تكون كلمة المرور 8 أحرف على الأقل';
+  String get business => 'الأعمال';
 
   @override
-  String get passwordWeak =>
-      'يجب أن تحتوي كلمة المرور على حرف كبير وحرف صغير ورقم ورمز خاص';
+  String get sports => 'الرياضة';
 
   @override
-  String get confirmYourPassword => 'يرجى تأكيد كلمة المرور';
+  String get technology => 'التكنولوجيا';
 
   @override
-  String get passwordsDoNotMatch => 'كلمتا المرور غير متطابقتين';
+  String get entertainment => 'الترفيه';
 
   @override
-  String get enterEventTitle => 'يرجى إدخال عنوان الحدث';
+  String get health => 'الصحة';
 
   @override
-  String get eventTitleTooShort => 'يجب أن يكون عنوان الحدث 3 أحرف على الأقل';
+  String get science => 'العلوم';
 
   @override
-  String get enterEventDescription => 'يرجى إدخال وصف الحدث';
+  String get viewAll => 'عرض الكل';
 
   @override
-  String get eventDescriptionTooShort =>
-      'يجب أن يكون وصف الحدث 10 أحرف على الأقل';
+  String get goToHome => 'الذهاب للرئيسية';
+
+  @override
+  String get theme => 'المظهر';
+
+  @override
+  String get dark => 'داكن';
+
+  @override
+  String get light => 'فاتح';
+
+  @override
+  String get language => 'اللغة';
+
+  @override
+  String get english => 'English';
+
+  @override
+  String get arabic => 'العربية';
 }

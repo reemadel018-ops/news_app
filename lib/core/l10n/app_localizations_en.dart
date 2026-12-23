@@ -10,43 +10,59 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get enterYourName => 'Please enter your name';
+  String get appName => 'News App';
 
   @override
-  String get enterValidName => 'Name must be at least 3 characters';
+  String get home => 'Home';
 
   @override
-  String get enterYourEmail => 'Please enter your email';
+  String get goodMorning => 'Good Morning';
 
   @override
-  String get enterValidEmail => 'Please enter a valid email address';
+  String get newsForYou => 'Here is Some News For You';
 
   @override
-  String get enterYourPassword => 'Please enter your password';
+  String get general => 'General';
 
   @override
-  String get passwordTooShort => 'Password must be at least 8 characters';
+  String get business => 'Business';
 
   @override
-  String get passwordWeak =>
-      'Password must include uppercase, lowercase, a number, and a special character';
+  String get sports => 'Sports';
 
   @override
-  String get confirmYourPassword => 'Please confirm your password';
+  String get technology => 'Technology';
 
   @override
-  String get passwordsDoNotMatch => 'Passwords do not match';
+  String get entertainment => 'Entertainment';
 
   @override
-  String get enterEventTitle => 'Please enter an event title';
+  String get health => 'Health';
 
   @override
-  String get eventTitleTooShort => 'Event title must be at least 3 characters';
+  String get science => 'Science';
 
   @override
-  String get enterEventDescription => 'Please enter an event description';
+  String get viewAll => 'View All';
 
   @override
-  String get eventDescriptionTooShort =>
-      'Event description must be at least 10 characters';
+  String get goToHome => 'Go To Home';
+
+  @override
+  String get theme => 'Theme';
+
+  @override
+  String get dark => 'Dark';
+
+  @override
+  String get light => 'Light';
+
+  @override
+  String get language => 'Language';
+
+  @override
+  String get english => 'English';
+
+  @override
+  String get arabic => 'العربية';
 }
