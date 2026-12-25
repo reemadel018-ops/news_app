@@ -14,4 +14,7 @@ abstract class NewsApiClient {
 
   @GET("/v2/top-headlines")
   Future<ArticlesResponse> getArticles(@Query("sources") String sourceId);
+
+  @GET("/v2/everything")
+Future<ArticlesResponse> searchArticles(@Query("q") String query);
 }

@@ -7,6 +7,7 @@ import 'package:news_app/core/provider/app_config_provider.dart';
 import 'package:news_app/models/news_category.dart';
 import 'package:news_app/ui/home/taps/home_tab.dart';
 import 'package:news_app/ui/home/taps/news_tab.dart';
+import 'package:news_app/ui/search/search_screen.dart';
 
 import 'package:provider/provider.dart';
 
@@ -36,7 +37,10 @@ class _HomeScreenState extends State<HomeScreen> {
         actions: [
           IconButton(
             onPressed: () {
-              // todo open search page
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const SearchScreen()),
+              );
             },
             icon: Icon(IconsaxPlusLinear.search_normal),
           ),
@@ -55,9 +59,14 @@ class _HomeScreenState extends State<HomeScreen> {
           height: 200,
           width: double.infinity,
           color: context.colors.primary,
-          child: Center(child: Text(AppLocalizations.of(context)!.appName, style: context.titleMedium!.copyWith(
-            color: context.colors.surface
-          ))),
+          child: Center(
+            child: Text(
+              AppLocalizations.of(context)!.appName,
+              style: context.titleMedium!.copyWith(
+                color: context.colors.surface,
+              ),
+            ),
+          ),
         ),
         16.verticalSpacing,
         InkWell(
@@ -71,19 +80,28 @@ class _HomeScreenState extends State<HomeScreen> {
               children: [
                 Icon(IconsaxPlusLinear.home),
                 16.horizontalSpacing,
-                Text(AppLocalizations.of(context)!.goToHome, style: context.labelMedium),
+                Text(
+                  AppLocalizations.of(context)!.goToHome,
+                  style: context.labelMedium,
+                ),
               ],
             ),
           ),
         ),
-        Padding(padding: const EdgeInsets.symmetric(horizontal: 16), child: Divider()),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16),
+          child: Divider(),
+        ),
         Padding(
           padding: const EdgeInsets.all(16.0),
           child: Row(
             children: [
               Icon(IconsaxPlusLinear.color_swatch),
               8.horizontalSpacing,
-              Text(AppLocalizations.of(context)!.theme, style: context.labelMedium),
+              Text(
+                AppLocalizations.of(context)!.theme,
+                style: context.labelMedium,
+              ),
             ],
           ),
         ),
@@ -114,14 +132,20 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         ),
         16.verticalSpacing,
-        Padding(padding: const EdgeInsets.symmetric(horizontal: 16), child: Divider()),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16),
+          child: Divider(),
+        ),
         Padding(
           padding: const EdgeInsets.all(16.0),
           child: Row(
             children: [
               Icon(IconsaxPlusLinear.language_circle),
               8.horizontalSpacing,
-              Text(AppLocalizations.of(context)!.language, style: context.labelMedium),
+              Text(
+                AppLocalizations.of(context)!.language,
+                style: context.labelMedium,
+              ),
             ],
           ),
         ),
