@@ -8,25 +8,25 @@ A Flutter news application powered by [NewsAPI](https://newsapi.org). Browse new
 
 ## ✨ Features
 
-- **Categories:** General, Business, Sports, Technology, Entertainment, Health and Science
-- **Sources:** pick a news source within each category
-- **Article preview:** a bottom sheet with the image and a short excerpt
-- **Full article:** opens inside the app using a WebView
-- **Search:** results update as you type
-- **Themes:** light and dark mode
-- **Localization:** English and Arabic
+- 🗂️ **Categories:** General, Business, Sports, Technology, Entertainment, Health and Science
+- 📡 **Sources:** pick a news source within each category
+- 👀 **Article preview:** a bottom sheet with the image and a short excerpt
+- 🌐 **Full article:** opens inside the app using a WebView
+- 🔍 **Search:** results update as you type
+- 🌗 **Themes:** light and dark mode
+- 🌍 **Localization:** English and Arabic
 
 ## 🛠 Tech Stack
 
 | Purpose | Package |
 |---|---|
-| State management | `provider` |
-| Networking | `dio`, `retrofit` |
-| Request logging | `pretty_dio_logger` |
-| Environment variables | `flutter_dotenv` |
-| Image caching | `cached_network_image` |
-| In-app browser | `webview_flutter` |
-| Icons | `iconsax_plus` |
+| 🧠 State management | `provider` |
+| 🔌 Networking | `dio`, `retrofit` |
+| 📝 Request logging | `pretty_dio_logger` |
+| 🔐 Environment variables | `flutter_dotenv` |
+| 🖼️ Image caching | `cached_network_image` |
+| 🌐 In-app browser | `webview_flutter` |
+| 🎨 Icons | `iconsax_plus` |
 
 ## 📂 Project Structure
 
@@ -41,22 +41,22 @@ lib/
 
 ## 🚀 Getting Started
 
-1. Clone the repository:
+1. 📥 Clone the repository:
 
    ```bash
    git clone https://github.com/reemadel018-ops/news_app.git
    cd news_app
    ```
 
-2. Get a free API key from [newsapi.org](https://newsapi.org/register).
+2. 🔑 Get a free API key from [newsapi.org](https://newsapi.org/register).
 
-3. Create a `.env` file in the project root:
+3. 📄 Create a `.env` file in the project root:
 
    ```
    API_KEY=your_api_key
    ```
 
-4. Install dependencies, generate the code and run:
+4. ▶️ Install dependencies, generate the code and run:
 
    ```bash
    flutter pub get
